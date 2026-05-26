@@ -1,0 +1,21 @@
+titre_poste,median_salary_mad,avg_salary_mad,salary_samples,avg_exp_years,total_offers
+Développeur Backend,19705.0,19052.0,244,4.3,244
+Data Scientist,19686.0,19184.0,256,4.1,256
+Développeur Java,19583.0,18768.0,253,4.4,253
+UX/UI Designer,19105.0,18719.0,238,3.8,238
+Data Analyst,18923.0,18969.0,257,4.2,257
+Scrum Master,18869.0,18323.0,237,4.2,237
+Administrateur Systèmes,18494.0,18132.0,257,4.5,257
+Développeur Python,18478.0,18273.0,266,4.3,266
+Chef de Projet IT,18387.0,18332.0,246,5.0,246
+Consultant BI,18226.0,18333.0,252,4.1,252
+DevOps Engineer,18137.0,17921.0,246,4.6,246
+Développeur Fullstack,18031.0,18095.0,256,4.6,256
+Expert Cybersécurité,17869.0,18090.0,246,4.6,246
+Architecte Cloud,17746.0,18099.0,231,4.3,231
+Ingénieur Réseaux,17725.0,17937.0,253,4.2,253
+Ingénieur IA,17650.0,17874.0,257,4.3,257
+Data Engineer,17648.0,17863.0,242,4.5,242
+Product Owner,17415.0,17846.0,242,4.2,242
+Développeur Mobile,17283.0,17609.0,272,4.6,272
+Développeur Frontend,17102.0,17710.0,249,4.2,249

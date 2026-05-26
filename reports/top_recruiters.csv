@@ -1,0 +1,31 @@
+entreprise,nb_offers,ville,avg_salary_min_mad,avg_salary_max_mad,sources
+Alves,67,Meknès,16935.0,25592.0,linkedin|marocannonce|rekrute
+Descamps,60,Béni Mellal,18797.0,27507.0,linkedin|marocannonce|rekrute
+Lacroix,60,Béni Mellal,17444.0,26472.0,linkedin|marocannonce|rekrute
+Brun,57,Tétouan,16651.0,24830.0,linkedin|marocannonce|rekrute
+Joly,52,Béni Mellal,19873.0,27740.0,linkedin|marocannonce|rekrute
+Le Goff,50,Rabat,17496.0,25664.0,linkedin|marocannonce|rekrute
+Raynaud,50,El Jadida,19088.0,27571.0,linkedin|marocannonce|rekrute
+Allard,48,Agadir,19323.0,28883.0,linkedin|marocannonce|rekrute
+Peltier,46,Béni Mellal,18463.0,27689.0,linkedin|marocannonce|rekrute
+Ledoux,45,Mohammédia,17137.0,25886.0,linkedin|marocannonce|rekrute
+Regnier,42,Tétouan,17383.0,25694.0,linkedin|marocannonce|rekrute
+Regnier S.A.,41,Rabat,18735.0,28164.0,linkedin|marocannonce|rekrute
+Leleu S.A.R.L.,36,El Jadida,17588.0,25304.0,linkedin|marocannonce|rekrute
+Louis S.A.,36,Fès,18932.0,27202.0,linkedin|marocannonce|rekrute
+Leclercq,36,Casablanca,18302.0,26311.0,linkedin|marocannonce|rekrute
+Foucher S.A.S.,35,Marrakech,18522.0,27182.0,linkedin|marocannonce|rekrute
+Couturier,35,Rabat,17011.0,26177.0,linkedin|marocannonce|rekrute
+Lebon S.A.S.,35,Salé,17797.0,27003.0,linkedin|marocannonce|rekrute
+Olivier Bertin S.A.R.L.,35,Tétouan,17270.0,25267.0,linkedin|marocannonce|rekrute
+Jacquot,34,Casablanca,17673.0,26571.0,linkedin|marocannonce|rekrute
+Gay S.A.S.,34,El Jadida,16514.0,25849.0,linkedin|marocannonce|rekrute
+Clément,34,Mohammédia,19583.0,27732.0,linkedin|marocannonce|rekrute
+Royer,33,Meknès,17269.0,25572.0,linkedin|marocannonce|rekrute
+Fabre,33,Salé,17853.0,24808.0,linkedin|marocannonce|rekrute
+Morel,33,Tanger,16426.0,24101.0,linkedin|marocannonce|rekrute
+Chevallier SARL,33,Fès,19920.0,28211.0,linkedin|marocannonce|rekrute
+Aubry SA,33,Kénitra,16203.0,24339.0,linkedin|marocannonce|rekrute
+Rey Bousquet S.A.R.L.,32,Fès,18429.0,27219.0,linkedin|marocannonce|rekrute
+Delaunay Perret SARL,32,Tétouan,20107.0,29448.0,linkedin|marocannonce|rekrute
+Peron,32,Marrakech,18040.0,26438.0,linkedin|marocannonce|rekrute
